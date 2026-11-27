@@ -8,6 +8,10 @@ Enable this client-side add-on alongside Starlight River and select Chinese in t
 
 The translation covers items and settings as well as branching NPC dialogue, Star Sight hints, nested keyword tooltips, bestiary entries and cooking descriptions. This release targets Starlight River 0.2.9.4.
 
+滑鼠指向提及機制關鍵詞的物品，即可在一般說明中讀到簡短用途。同一關鍵詞只註釋一次。按住遊戲的上移鍵仍可展開星光之河的詳細解釋。
+
+Hover over an item with a marked mechanic to read its short usage note. Each term appears once in the tooltip. Hold the game's Up control for Starlight River's detailed glossary.
+
 Starlight Boat 提供基礎譯文，Velvet & Lia 校訂、補譯並整合。來源與授權見 [NOTICE.txt](NOTICE.txt) 與 [LICENSE.txt](LICENSE.txt)。版本與驗證見 [開發紀錄](DEVELOPMENT.md)。
 
 Base translation by Starlight Boat. Traditional Chinese editing, additional translations and integration by Velvet & Lia. See the notices above for attribution and licensing.

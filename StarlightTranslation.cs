@@ -36,6 +36,8 @@ public sealed class StarlightTranslation : Mod
             "StarlightRiver.Content.Items.Food.Ingredient|ModifyTooltips",
             "StarlightRiver.Content.Items.Food.Meal|ModifyTooltips",
             "StarlightRiver.Core.DialogManager|BuildForCurrentLocale",
+            "StarlightRiver.Content.GUI.DialogUI|SetData",
+            "StarlightRiver.Content.GUI.DialogUI|Draw",
             "StarlightRiver.Core.TutorialManager|BuildForCurrentLocale",
             "StarlightRiver.Core.Systems.KeywordSystem.KeywordLoader|LoadFromFile",
             "StarlightRiver.Content.Abilities.Hint.HintLoader|LoadFromFile"
@@ -49,8 +51,12 @@ public sealed class StarlightTranslation : Mod
                 Logger.Warn($"Translation target unavailable: {scope}");
                 continue;
             }
-            foreach (MethodBase method in members)
-                hooks.Add(new ILHook(method, il => LocalizeMethod(il, translations)));
+            foreach (MethodBase method in members) {
+                if (type.FullName == "StarlightRiver.Content.GUI.DialogUI")
+                    hooks.Add(new ILHook(method, il => DialogueLayout.Patch(il, method.Name)));
+                else
+                    hooks.Add(new ILHook(method, il => LocalizeMethod(il, translations)));
+            }
         }
     }
 
@@ -78,6 +84,11 @@ public sealed class StarlightTranslation : Mod
                 // Only the four upstream JSON readers reach this replacement.
                 instruction.OpCode = OpCodes.Call;
                 instruction.Operand = il.Import(typeof(StarlightTranslation).GetMethod(nameof(ReadLocale), BindingFlags.NonPublic | BindingFlags.Static));
+            } else if (instruction.OpCode == OpCodes.Ldfld && instruction.Operand is FieldReference tip &&
+                tip.Name == "tip" && tip.DeclaringType.FullName.StartsWith("StarlightRiver.Content.Prefixes.Accessory.", StringComparison.Ordinal)) {
+                // Prefix instances are registered before this mod loads. Translate at display time.
+                cursor.Goto(instruction, MoveType.After);
+                cursor.EmitDelegate<Func<string,string>>(text => Chinese && translations.TryGetValue(text, out var v) ? v : text);
             } else if (instruction.OpCode == OpCodes.Ldfld && instruction.Operand is FieldReference field &&
                 field.DeclaringType.FullName == "StarlightRiver.Content.Items.Food.Ingredient" && field.Name == "ItemTooltip") {
                 cursor.Goto(instruction, MoveType.After);

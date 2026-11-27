@@ -1,5 +1,12 @@
 # 開發紀錄 / Development notes
 
+## 0.1.1 · 2026-11-27
+
+- 中文 NPC 對話依遊戲字型字寬拆成可換行的文字片段，再交由原框繪製、量高與排列按鈕。保留上色、逐字顯示與對話分支。右、下邊界改依 UI 縮放換算。0.1.0 有 19 段超出 500 像素欄寬，最長 1,482 像素。 / Wrap Chinese dialogue at measured text-element boundaries. The native renderer, reveal animation and color tags remain in use. Correct the viewport units for the right and bottom edge checks.
+- 星光之河為原版及模組武器加入的彈藥列改為「使用彈藥：」，保留原彈藥圖示。11 個啟動時儲存效果文字的修飾語改在產生提示時翻譯，補上漸弱、完美、星灼漏譯的效果行。 / Translate the ranged ammo label, resolve cached prefix text at display time and cover the missing Sapping, Perfected and Starborn lines.
+- 11 個機制關鍵詞在一般提示內各有一行簡註，涵蓋原模組的不同顯示風格。依實作校正屏障與撕裂的說明。另補灌注、材料與祭壇供品用途。核對依據包括原模組 BarrierPlayer.ModifyHurt 及後續傷害處理、ShreddedNPC.UpdateLifeRegen、InoculationPlayer.ReduceDoT、AbilityHandler、InfusionItem.RightClick 及 VitricBossAltar.RightClick。 / Inline notes explain marked mechanics in ordinary item tooltips. Verified descriptions against the upstream combat, ability, crafting and altar implementations.
+- 隔離客戶端核對 36 段對話、中英切換、26 種修飾語名稱與效果、木弓與迷你鯊的提示，以及物品欄提示產生流程。在 1600×900 畫面右下角使用原對話介面繪製織璃匠對話，分別檢查 100% 與 150% UI 的正文及按鈕位置。 / Tested all dialogue records and prefix names/effects, actual tooltip generation and both ammo types; rendered the original dialogue interface at the lower-right corner at two UI scales. These were isolated client checks.
+
 ## 0.1.0 · 2026-11-27
 
 - 對照本機 Starlight River 0.2.9.4 的 2,243 個本地化欄位，沿用並校訂 Starlight Boat 譯文。保留原本的留白、未知標記、署名和遊戲格式標記。修正投擲鐮刀的 90 魔力與折射尖刃的 25% 近戰易傷。 / Aligned the community translation with all 2,243 source localization fields, preserving intentional blanks, signatures and formatting. Corrected the scythe mana cost and refractive blade melee vulnerability.

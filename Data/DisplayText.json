@@ -10,6 +10,9 @@
   "StarlightRiver.Content.Abilities.ForbiddenWinds.GatheringWinds|UpdateActive": {
     "Defense shattered!": "防禦粉碎！"
   },
+  "StarlightRiver.Content.Archaeology.ArchaeologyMapLayer|Draw": {
+    "Artifact": "遺物"
+  },
   "StarlightRiver.Content.Biomes.MoonstoneBiomeSystem|ReplaceMeteorWithMoonstone": {
     "A shard of the moon has landed!": "一枚月亮碎片墜落了！"
   },
@@ -75,6 +78,9 @@
   },
   "StarlightRiver.Content.GUI.KeybindHelper|Draw": {
     "There are some [c/FFCC44:Keybinds] you'll want to set to use your starlight powers!\n\nYou can set them right here.": "有幾個使用星光能力的[c/FFCC44:按鍵]需要先設定！\n\n你可以直接在這裡設定。"
+  },
+  "StarlightRiver.Content.GUI.SubmitButton|Draw": {
+    "Submit": "交付"
   },
   "StarlightRiver.Content.Items.ArmsDealer.DefenseSystem|ModifyTooltips": {
     "'s Defense System": "的防衛系統"
@@ -367,6 +373,12 @@
   "StarlightRiver.Content.Pickups.ForbiddenWindsPickup|GetHint": {
     "A dense conflux of Starlight energy... could this be the tangle Alican mentioned?": "濃密的星光匯聚於此……這就是艾莉坎說的能量團嗎？"
   },
+  "StarlightRiver.Content.Prefixes.Accessory.BarrierPrefix+<GetTooltipLines>d__10|MoveNext": {
+    "+8 maximum {{Barrier}}": "{{屏障}}上限 +8",
+    "+4 maximum {{Barrier}}": "{{屏障}}上限 +4",
+    "+12 maximum {{Barrier}}": "{{屏障}}上限 +12",
+    "+16 maximum {{Barrier}}": "{{屏障}}上限 +16"
+  },
   "StarlightRiver.Content.Prefixes.Accessory.Cursed.Carnal+<GetTooltipLines>d__7|MoveNext": {
     "20% reduced critical strike damage": "暴擊傷害降低 20%",
     "+8% {{Inoculation}}": "{{抗性接種}} +8%",
@@ -398,32 +410,17 @@
     "+10 mana regeneration": "魔力再生 +10",
     "-2% damage": "傷害 -2%",
     "-2% critical strike chance": "暴擊率 -2%",
-    "-2 defense": "防禦 -2"
+    "-2 defense": "防禦 -2",
+    "+10 life regeneration": "生命再生 +10"
   },
   "StarlightRiver.Content.Prefixes.Accessory.Cursed.Unfaithful+<GetTooltipLines>d__7|MoveNext": {
     "+6% critical strike chance": "暴擊率 +6%",
     "-5% damage": "傷害 -5%"
   },
-  "StarlightRiver.Content.Prefixes.Accessory.DefensivePrefix|.ctor": {
-    "+8 maximum {{Barrier}}": "{{屏障}}上限 +8"
-  },
-  "StarlightRiver.Content.Prefixes.Accessory.DoTResistPrefix1|.ctor": {
-    "+2% {{Inoculation}}": "{{抗性接種}} +2%"
-  },
-  "StarlightRiver.Content.Prefixes.Accessory.DoTResistPrefix2|.ctor": {
-    "+4% {{Inoculation}}": "{{抗性接種}} +4%"
-  },
-  "StarlightRiver.Content.Prefixes.Accessory.DoTResistPrefix3|.ctor": {
+  "StarlightRiver.Content.Prefixes.Accessory.DoTResistPrefix+<GetTooltipLines>d__10|MoveNext": {
+    "+2% {{Inoculation}}": "{{抗性接種}} +2%",
+    "+4% {{Inoculation}}": "{{抗性接種}} +4%",
     "+5% {{Inoculation}}": "{{抗性接種}} +5%"
-  },
-  "StarlightRiver.Content.Prefixes.Accessory.LayeredPrefix|.ctor": {
-    "+4 maximum {{Barrier}}": "{{屏障}}上限 +4"
-  },
-  "StarlightRiver.Content.Prefixes.Accessory.PlatedPrefix|.ctor": {
-    "+12 maximum {{Barrier}}": "{{屏障}}上限 +12"
-  },
-  "StarlightRiver.Content.Prefixes.Accessory.ReinforcedPrefix|.ctor": {
-    "+16 maximum {{Barrier}}": "{{屏障}}上限 +16"
   },
   "StarlightRiver.Content.Prefixes.Accessory.Relic.Flawless+<GetTooltipLines>d__7|MoveNext": {
     "Reduces damage taken by 10%": "所受傷害降低 10%",
@@ -437,23 +434,19 @@
   },
   "StarlightRiver.Content.Prefixes.Accessory.Relic.Perfected+<GetTooltipLines>d__7|MoveNext": {
     "6% increased critical strike chance": "暴擊率提高 6%",
-    "25% increased critical strike damage": "暴擊傷害提高 25%"
+    "25% increased critical strike damage": "暴擊傷害提高 25%",
+    "10% increased damage": "傷害提高 10%"
   },
   "StarlightRiver.Content.Prefixes.Accessory.Relic.Starborn+<GetTooltipLines>d__7|MoveNext": {
     "Increases maximum mana by 50": "最大魔力增加 50 點",
-    "Increases maximum starlight by 1": "星光上限增加 1 點"
+    "Increases maximum starlight by 1": "星光上限增加 1 點",
+    "5% increased magic damage": "魔法傷害提高 5%"
   },
-  "StarlightRiver.Content.Prefixes.Accessory.StaminaPrefix1|.ctor": {
-    "+1 Starlight regeneration": "星光再生 +1"
-  },
-  "StarlightRiver.Content.Prefixes.Accessory.StaminaPrefix2|.ctor": {
-    "+2 Starlight regeneration": "星光再生 +2"
-  },
-  "StarlightRiver.Content.Prefixes.Accessory.StaminaPrefix3|.ctor": {
-    "+3 Starlight regeneration": "星光再生 +3"
-  },
-  "StarlightRiver.Content.Prefixes.Accessory.StaminaPrefix4|.ctor": {
-    "+4 Starlight regeneration": "星光再生 +4"
+  "StarlightRiver.Content.Prefixes.Accessory.StaminaPrefix+<GetTooltipLines>d__10|MoveNext": {
+    "+1 Starlight regeneration": "{{星光}}再生 +1",
+    "+2 Starlight regeneration": "{{星光}}再生 +2",
+    "+3 Starlight regeneration": "{{星光}}再生 +3",
+    "+4 Starlight regeneration": "{{星光}}再生 +4"
   },
   "StarlightRiver.Content.Prefixes.CombatMountPrefixes.Feral+<GetTooltipLines>d__1|MoveNext": {
     "+35% Attack Speed": "攻擊速度 +35%",
@@ -509,7 +502,8 @@
     " Gemstone": "寶石"
   },
   "StarlightRiver.Core.StarlightItem|ModifyTooltips": {
-    " critical strike damage": "暴擊傷害"
+    " critical strike damage": "暴擊傷害",
+    "Uses:": "使用彈藥："
   },
   "StarlightRiver.Core.StarlightPlayer|OnEnterWorld": {
     "Warning - Master Mode": "大師模式提醒",
@@ -585,11 +579,5 @@
   },
   "StarlightRiver.Core.Systems.KeywordSystem.KeywordScanner|ModifyTooltips": {
     "[c/AAAAAA:Press UP for more info]": "[c/AAAAAA:按住上鍵查看詳情]"
-  },
-  "StarlightRiver.Content.Archaeology.ArchaeologyMapLayer|Draw": {
-    "Artifact": "遺物"
-  },
-  "StarlightRiver.Content.GUI.SubmitButton|Draw": {
-    "Submit": "交付"
   }
 }
