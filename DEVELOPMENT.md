@@ -1,5 +1,10 @@
 # 開發紀錄 / Development notes
 
+## 0.1.2 · 2026-11-28
+
+- 極光之觸入口分三段顯示「在藍色方格上放置物塊」，中段沿用天藍色。中文排版使用每段實際繪製寬度並預留描邊間距。 / The Auroracle entrance hint now uses a complete Chinese sentence. The middle phrase keeps its sky-blue color. Each Chinese run advances by the measured draw width plus room for its outline.
+- 隔離客戶端呼叫原機關的繪製方法，在 100%、150%、200% 縮放核對中英文成像、中文三段像素邊界及開門後隱藏提示。兩組既有檢查共 5,172 項通過。 / The isolated client rendered the original tile at three zoom levels. Pixel comparisons covered both languages, separation of all three Chinese runs and suppression after opening the gate. All 5,172 existing checks passed.
+
 ## 0.1.1 · 2026-11-27
 
 - 中文 NPC 對話依遊戲字型字寬拆成可換行的文字片段，再交由原框繪製、量高與排列按鈕。保留上色、逐字顯示與對話分支。右、下邊界改依 UI 縮放換算。0.1.0 有 19 段超出 500 像素欄寬，最長 1,482 像素。 / Wrap Chinese dialogue at measured text-element boundaries. The native renderer, reveal animation and color tags remain in use. Correct the viewport units for the right and bottom edge checks.

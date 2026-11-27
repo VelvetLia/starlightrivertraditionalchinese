@@ -470,7 +470,9 @@
     "Starlit Scholars": "星光學者"
   },
   "StarlightRiver.Content.Tiles.Permafrost.DoorBombShooter|SpecialDraw": {
-    "Place blocks on": "請在此放置物塊"
+    "Place blocks on": "在",
+    "BLUE": "藍色方格",
+    "squares": "上放置物塊"
   },
   "StarlightRiver.Content.Tiles.Starlight.StarlightPylon|ValidTeleportCheck_DestinationPostCheck": {
     "This pylon is dormant...": "這座晶塔尚未甦醒……"

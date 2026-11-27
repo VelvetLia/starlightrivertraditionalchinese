@@ -4,6 +4,7 @@ using System.IO;
 using System.Linq;
 using System.Reflection;
 using System.Text.Json;
+using Microsoft.Xna.Framework;
 using Mono.Cecil;
 using Mono.Cecil.Cil;
 using MonoMod.Cil;
@@ -54,6 +55,11 @@ public sealed class StarlightTranslation : Mod
             foreach (MethodBase method in members) {
                 if (type.FullName == "StarlightRiver.Content.GUI.DialogUI")
                     hooks.Add(new ILHook(method, il => DialogueLayout.Patch(il, method.Name)));
+                else if (scope == "StarlightRiver.Content.Tiles.Permafrost.DoorBombShooter|SpecialDraw")
+                    hooks.Add(new ILHook(method, il => {
+                        PatchEntranceHintSpacing(il);
+                        LocalizeMethod(il, translations);
+                    }));
                 else
                     hooks.Add(new ILHook(method, il => LocalizeMethod(il, translations)));
             }
@@ -104,6 +110,27 @@ public sealed class StarlightTranslation : Mod
     }
 
     private static string SelectText(string original, string translated) => Chinese ? translated : original;
+
+    // DrawBorderString returns the measured size at the actual draw scale. Carry the
+    // widths forward within this one draw so each colored run clears the previous shadow.
+    private static void PatchEntranceHintSpacing(ILContext il)
+    {
+        var cursor = new ILCursor(il);
+        var nextX = new VariableDefinition(il.Import(typeof(float)));
+        il.Body.Variables.Add(nextX);
+        cursor.GotoNext(MoveType.After, i => i.MatchLdstr("Place blocks on"));
+        foreach (var (nextText, englishOffset) in new[] { ("BLUE", 90f), ("squares", 130f) }) {
+            cursor.GotoNext(MoveType.After, i => i.MatchCall(typeof(Terraria.Utils), "DrawBorderString"));
+            cursor.Emit(OpCodes.Dup);
+            cursor.Emit(OpCodes.Ldloc, nextX);
+            cursor.EmitDelegate<Func<Vector2, float, float>>((size, start) => start + size.X + 4f);
+            cursor.Emit(OpCodes.Stloc, nextX);
+            cursor.GotoNext(MoveType.After, i => i.MatchLdstr(nextText));
+            cursor.GotoNext(MoveType.After, i => i.MatchLdcR4(englishOffset));
+            cursor.Emit(OpCodes.Ldloc, nextX);
+            cursor.EmitDelegate<Func<float, float, float>>((original, measured) => Chinese ? measured : original);
+        }
+    }
 
     private static Stream ReadLocale(Mod source, string path, bool newFileStream)
     {
