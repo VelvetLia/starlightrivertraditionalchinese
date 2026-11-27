@@ -1,0 +1,595 @@
+{
+  "StarlightRiver.Compat.BossChecklist.BossChecklistCalls|CallBossChecklist": {
+    "Drop a Suspicious Looking Offering into the prismatic waters of the Permafrost Shrine, accessed only through the coldest caves.": "從最寒冷的洞穴深入永凍神殿，將可疑的供品投入映著稜光的水域。",
+    "The frozen cathedral falls silent.": "冰封的大教堂重歸寂靜。",
+    "Challenge the glassweaver in his forge, near the edge of the Vitric Desert.": "前往琉晶沙漠邊緣，在鍛爐旁挑戰織璃匠。",
+    "The Glassweaver claims victory.": "織璃匠宣告勝利。",
+    "Use a Glass Idol at the altar atop the Vitric Temple, after breaking the crystal covering it using Forbidden Winds.": "用禁忌之風撞碎覆蓋祭壇的水晶，再於琉晶神殿頂端的祭壇使用琉璃神像。",
+    "The Vitric Forge falls silent. The Glassweaver is dissapointed.": "琉晶鍛爐重歸寂靜。織璃匠頗為失望。"
+  },
+  "StarlightRiver.Content.Abilities.ForbiddenWinds.GatheringWinds|UpdateActive": {
+    "Defense shattered!": "防禦粉碎！"
+  },
+  "StarlightRiver.Content.Biomes.MoonstoneBiomeSystem|ReplaceMeteorWithMoonstone": {
+    "A shard of the moon has landed!": "一枚月亮碎片墜落了！"
+  },
+  "StarlightRiver.Content.Bosses.GlassMiniboss.GlassweaverFriendly|AI": {
+    "The Glassweaver has moved into the forge!": "織璃匠已遷入鍛爐！"
+  },
+  "StarlightRiver.Content.Bosses.GlassMiniboss.Glassweaver|AI": {
+    "Worker of the Anvil": "鍛砧匠人"
+  },
+  "StarlightRiver.Content.Bosses.GlassMiniboss.Glassweaver|GauntletWave0": {
+    "Begin!": "開始！"
+  },
+  "StarlightRiver.Content.Bosses.GlassMiniboss.Glassweaver|SetBestiary": {
+    "The glassweaver is a strange creature from an ancient race, upholding a nearly time-lost tradition of shaping mystical vitric glass.": "@Mods.StarlightRiverTraditionalChinese.Bestiary.Glassweaver"
+  },
+  "StarlightRiver.Content.Bosses.SquidBoss.Auroraborn|SetBestiary": {
+    "Aurora squid can gather ambient light from the aurora to 'fill' the glands on their head, storing it for later use as energy or for self defense.": "@Mods.StarlightRiverTraditionalChinese.Bestiary.Auroraborn"
+  },
+  "StarlightRiver.Content.Bosses.SquidBoss.Auroraling|SetBestiary": {
+    "Baby aurora squid are born with their light-sacs fully charged from the glow of their mother, and will rely on this energy untill they are old enough to venture to the surface to gather their own.": "@Mods.StarlightRiverTraditionalChinese.Bestiary.Auroraling"
+  },
+  "StarlightRiver.Content.Bosses.SquidBoss.SquidBoss|AI": {
+    ", The Venerated": "，冰海崇靈"
+  },
+  "StarlightRiver.Content.Bosses.SquidBoss.SquidBoss|SetBestiary": {
+    "An aquatic titan that stalks the impossibly cold waters behind its temple, channeling the light of the aurora into powerful magic to hunt its prey.": "@Mods.StarlightRiverTraditionalChinese.Bestiary.SquidBoss"
+  },
+  "StarlightRiver.Content.Bosses.SquidBoss.SquidBoss|SpawnAnimation": {
+    "The Venerated": "冰海崇靈",
+    "Jammed Mod": "卡住的模組"
+  },
+  "StarlightRiver.Content.Bosses.VitricBoss.VitricBoss|AI": {
+    ", Shattered Sentinel": "，碎裂哨衛"
+  },
+  "StarlightRiver.Content.Bosses.VitricBoss.VitricBoss|SetBestiary": {
+    "Much like a regular sentinel, this sentinel works to protect settlements and remote outposts from enemies that would ruin the landscape. Unlike other sentinels, this sentinel has a rather sassy tone.": "@Mods.StarlightRiverTraditionalChinese.Bestiary.VitricBoss"
+  },
+  "StarlightRiver.Content.Bosses.VitricBoss.VitricBoss|SpawnAnimation": {
+    "Shattered Sentinel": "碎裂哨衛",
+    "Glass tax returns": "琉璃稅單"
+  },
+  "StarlightRiver.Content.Buffs.Full|.ctor": {
+    "Cannot consume any more rich food": "已經吃飽了，吃不下更多料理。"
+  },
+  "StarlightRiver.Content.Buffs.HotspringHeal|ModifyBuffText": {
+    "An evil presence prevents you from relaxing in the hot springs!": "附近的邪惡氣息讓你無法在溫泉裡放鬆！"
+  },
+  "StarlightRiver.Content.CustomHooks.CharacterSelectAddons|DrawSpecialCharacter": {
+    "Deaths: ": "死亡次數："
+  },
+  "StarlightRiver.Content.GUI.BossRushScore|Draw": {
+    "Damage: ": "傷害：",
+    "Kills: ": "擊殺：",
+    " Hits taken: ": "　受擊：",
+    "Multiplier: ": "倍率：",
+    "Total score: ": "總分：",
+    "Results": "試煉結果"
+  },
+  "StarlightRiver.Content.GUI.ChefBagUI|Draw": {
+    "Sort mode:\n": "排序方式：\n",
+    "Cookbook": "食譜",
+    "Ingredients": "食材"
+  },
+  "StarlightRiver.Content.GUI.KeybindHelper|Draw": {
+    "There are some [c/FFCC44:Keybinds] you'll want to set to use your starlight powers!\n\nYou can set them right here.": "有幾個使用星光能力的[c/FFCC44:按鍵]需要先設定！\n\n你可以直接在這裡設定。"
+  },
+  "StarlightRiver.Content.Items.ArmsDealer.DefenseSystem|ModifyTooltips": {
+    "'s Defense System": "的防衛系統"
+  },
+  "StarlightRiver.Content.Items.BaseTypes.CursedAccessory|ModifyTooltips": {
+    "{{Cursed}} item": "{{詛咒}}物品"
+  },
+  "StarlightRiver.Content.Items.BaseTypes.RelicItem|ModifyTooltips": {
+    "Cannot be reforged": "無法重鑄",
+    "Items crafted with this one will inherit its prefix": "以它為材料製作的物品會繼承其修飾語"
+  },
+  "StarlightRiver.Content.Items.BaseTypes.Weapons.MultiAmmoWeapon|ModifyTooltips": {
+    "[c/646464:Press DOWN for ammo information]": "[c/646464:按住下鍵查看彈藥資訊]",
+    "Valid Ammunition:\n": "可用彈藥：\n",
+    "Current Ammo:[i:": "目前彈藥：[i:"
+  },
+  "StarlightRiver.Content.Items.Breacher.BreacherChest|UpdateArmorSet": {
+    "A spotter drone follows you, charging energy with kills\nDouble tap DOWN to drain it and call down an orbital strike on an enemy": "哨戒無人機會跟隨你，並藉由擊殺敵人充能\n連按兩下向下鍵，消耗能量呼叫軌道打擊"
+  },
+  "StarlightRiver.Content.Items.Food.Ingredient|GetDescription": {
+    "Main Course": "主菜",
+    "Side Dish": "配菜",
+    "Bonus Effects": "額外效果",
+    "Seasonings": "調味料"
+  },
+  "StarlightRiver.Content.Items.Food.Ingredient|ModifyTooltips": {
+    " minutes ": "分",
+    " seconds ": "秒",
+    "Adds ": "增加",
+    "duration to food": "的料理持續時間"
+  },
+  "StarlightRiver.Content.Items.Food.Meal|CanUseItem": {
+    "Bad food! Please report me to the Mod devs.": "料理資料異常，請向模組開發者回報。"
+  },
+  "StarlightRiver.Content.Items.Food.Meal|ModifyTooltips": {
+    " with ": "配",
+    " and ": "與",
+    "m ": "分",
+    "s duration": "秒效果時間",
+    "s fullness": "秒飽足時間"
+  },
+  "StarlightRiver.Content.Items.Forest.SlimePrinceHead|UpdateArmorSet": {
+    "A slime prince follows you around\nDouble tap DOWN to temporarily merge with the prince, controlling it\nThe prince takes damage instead of you during this time": "一位史萊姆王子跟隨著你\n連按兩下向下鍵可暫時與王子合體並操控牠\n合體期間由牠代你承受傷害"
+  },
+  "StarlightRiver.Content.Items.Geomancer.GeomancerHood|ModifyTooltips": {
+    "hold UP for buff info": "按住上鍵查看增益資訊"
+  },
+  "StarlightRiver.Content.Items.Geomancer.GeomancerRobe|UpdateArmorSet": {
+    "Kills and critical strikes with magic have a chance to drop magic gems\nEach gem activates a different effect when picked up\nObtaining another gem stores the previous effect\nCollecting all briefly activates every effect at once": "魔法擊殺與暴擊有機率掉落魔法寶石\n拾取各種寶石可啟動不同效果；取得新寶石時，之前的效果會暫存\n集齊所有寶石即可短暫同時啟用全部效果"
+  },
+  "StarlightRiver.Content.Items.Haunted.PoltergeistHead|.ctor": {
+    "Your _ seems bored...": "你的_似乎有點無聊……",
+    "Your _ seem bored...": "你的_似乎有點無聊……",
+    "Your _ lost interest...": "你的_失去了興趣……",
+    "Your _ is hanging limply...": "你的_無精打采地垂著……",
+    "Your _ are hanging limply...": "你的_無精打采地垂著……",
+    "Looks like your _ isn't feeling it...": "看來你的_提不起勁……",
+    "Looks like your _ aren't feeling it...": "看來你的_提不起勁……",
+    "Your _ is clearly unimpressed...": "你的_顯然不為所動……",
+    "Your _ are clearly unimpressed...": "你的_顯然不為所動……",
+    "It seems the magic is just gone for your _...": "你的_像是徹底沒了魔力……",
+    "Looks like your _ is totally checked out...": "你的_像是徹底沒了魔力……",
+    "Looks like your _ are totally checked out...": "你的_像是徹底沒了魔力……",
+    "Your _ is hovering aimlessly...": "你的_漫無目的地飄著……",
+    "Your _ are hovering aimlessly...": "你的_漫無目的地飄著……"
+  },
+  "StarlightRiver.Content.Items.Haunted.PoltergeistHead|UpdateArmorSet": {
+    "Double tap DOWN with a magic weapon to haunt or unhaunt it, or with an empty hand to unhaunt all\nHaunted weapons float around you and attack automatically, but {{Reserve}} mana\nHaunted weapons become disinterested in non-magic users and can't be used while haunted": "手持魔法武器連按兩下向下鍵，可附靈或解除附靈；空手時可一次全部解除\n附靈武器環繞身旁自動攻擊，並{{保留}}一部分魔力\n附靈時無法手動使用；離開魔法職業的武器，它們就會失去興趣",
+    "haunted weapons": "附靈武器"
+  },
+  "StarlightRiver.Content.Items.Misc.Earthduster|get_ValidAmmos": {
+    "Deals area of effect damage": "造成範圍傷害",
+    "Inflicts {{BUFF:EbonsandDebuff}}": "造成{{BUFF:EbonsandDebuff}}",
+    "Homes onto enemies": "追蹤敵人",
+    "Gain regeneration on hit": "命中時獲得再生",
+    "Extracts some treasure when fired": "發射時可從彈藥中提取寶物",
+    "Inflicts {{BUFF:Frostburn}}": "造成{{BUFF:Frostburn}}",
+    "Pierces enemies": "貫穿敵人",
+    "Chance to spawn bees on death": "消失時有機率放出蜜蜂",
+    "Inflicts {{BUFF:OnFire}}": "造成{{BUFF:OnFire}}"
+  },
+  "StarlightRiver.Content.Items.Misc.ElectroArrow|ModifyTooltips": {
+    "Deals 25% bow damage": "造成弓傷害的 25%"
+  },
+  "StarlightRiver.Content.Items.Misc.ImpactSMGBuff|ModifyBuffText": {
+    "The Impact SMG deals ": "衝擊衝鋒槍傷害提高",
+    "% increased damage": "%"
+  },
+  "StarlightRiver.Content.Items.Misc.JadeStopwatch|ModifyTooltips": {
+    "Obtained by beating ": "擊敗",
+    " in ": "，用時"
+  },
+  "StarlightRiver.Content.Items.Misc.ShoeSpikesModification|ModifyTooltips": {
+    "Massively increased acceleration when touching the ground": "接觸地面時大幅提升加速度"
+  },
+  "StarlightRiver.Content.Items.Misc.Sling|get_ValidAmmos": {
+    "Flies faster and further": "飛得更快、更遠",
+    "Slower velocity but hits harder": "速度較慢，但威力更強",
+    "Weaker damage but inflicts Poisoned": "威力較低，但能使敵人中毒"
+  },
+  "StarlightRiver.Content.Items.Misc.SoilgunFiles.Soilgun|get_ValidAmmos": {
+    "Deals area of effect damage": "造成範圍傷害",
+    "Inflicts {{BUFF:EbonsandDebuff}}": "造成{{BUFF:EbonsandDebuff}}",
+    "Homes onto enemies": "追蹤敵人",
+    "Gain regeneration on hit": "命中時獲得再生",
+    "Extracts some treasure when fired": "發射時可從彈藥中提取寶物",
+    "Inflicts {{BUFF:Frostburn}}": "造成{{BUFF:Frostburn}}",
+    "Pierces enemies": "貫穿敵人",
+    "Chance to spawn bees on death": "消失時有機率放出蜜蜂",
+    "Inflicts {{BUFF:OnFire}}": "造成{{BUFF:OnFire}}"
+  },
+  "StarlightRiver.Content.Items.Misc.SwordBookParry|AI": {
+    "Cant block!": "無法格擋！"
+  },
+  "StarlightRiver.Content.Items.Moonstone.MoonstoneChest|ModifyTooltips": {
+    "hold UP for Datsuzei stats": "按住上鍵查看長槍數據"
+  },
+  "StarlightRiver.Content.Items.Moonstone.MoonstoneHead|ModifyTooltips": {
+    "hold UP for Datsuzei stats": "按住上鍵查看長槍數據"
+  },
+  "StarlightRiver.Content.Items.Moonstone.MoonstoneHead|UpdateArmorSet": {
+    "Accumulate lunar energy by dealing melee damage\nDouble tap DOWN to summon the legendary spear Datsuzei\nDatsuzei consumes this lunar energy and dissapears at zero": "造成近戰傷害以累積月能\n連按兩下向下鍵，召喚傳說之槍「奪勢」\n長槍會消耗月能，耗盡時消失"
+  },
+  "StarlightRiver.Content.Items.Moonstone.MoonstoneLegs|ModifyTooltips": {
+    "hold UP for Datsuzei stats": "按住上鍵查看長槍數據"
+  },
+  "StarlightRiver.Content.Items.Overgrow.Shaker|ModifyTooltips": {
+    "Snail Speed": "蝸牛般的速度"
+  },
+  "StarlightRiver.Content.Items.Permafrost.OverflowingUrn|ModifyTooltips": {
+    "damage over time": "持續傷害"
+  },
+  "StarlightRiver.Content.Items.Starwood.StarwoodChest|UpdateArmorSet": {
+    "Picking up mana stars empowers Starwood items, temporarily granting them new effects\nAll enemies have a chance of dropping mana stars on death": "撿起魔力星可暫時強化星木物品，賦予新的效果\n敵人皆有機率掉落魔力星"
+  },
+  "StarlightRiver.Content.Items.Utility.ArmorBag|ModifyTooltips": {
+    "No helmet": "無頭盔",
+    "No chestplate": "無胸甲",
+    "No leggings": "無護腿",
+    "Right click to equip stored armor\nRight click with armor to add it to the bag\nCtrl-Right click to empty the bag": "按右鍵穿上袋中護甲\n拿著護甲按右鍵可放入袋中\n按住 Ctrl 再按右鍵可清空袋子"
+  },
+  "StarlightRiver.Content.Items.Utility.ChefBag|SpecialIngredientPickup": {
+    "Ingredient added to chefs bag": "食材已收入廚師袋"
+  },
+  "StarlightRiver.Content.Items.Utility.MeteorForcer|UseItem": {
+    "A meteor is bound to fall next...": "下一次將有隕石墜落……"
+  },
+  "StarlightRiver.Content.Items.Utility.MoonstoneForcer|UseItem": {
+    "A moonstone is bound to fall next...": "下一次將有月石墜落……"
+  },
+  "StarlightRiver.Content.Items.Vitric.Coalescence|ModifyTooltips": {
+    "Slow charge": "緩慢蓄能"
+  },
+  "StarlightRiver.Content.Items.Vitric.FacetAndLattice|ModifyTooltips": {
+    "50 shield life": "護盾耐久 50"
+  },
+  "StarlightRiver.Content.Items.Vitric.ForgeMap|ModifyTooltips": {
+    "Glassweaver's... Map?": "織璃匠的……地圖？",
+    "Erm... This doesn't look quit right...": "呃……這張圖看起來好像不太對……",
+    "Glassweaver's Great Map of the Grand Forge Temple": "織璃匠巨著：大鍛爐神殿全圖"
+  },
+  "StarlightRiver.Content.Items.Vitric.GlassTempleMapUI|SafeUpdate": {
+    "Close Map": "關閉地圖"
+  },
+  "StarlightRiver.Content.Items.Vitric.LatticeProjectile|AI": {
+    "Cant block!": "無法格擋！"
+  },
+  "StarlightRiver.Content.Items.Vitric.VitricHead|UpdateArmorSet": {
+    "Accumulate powerful glass shards over time\nDouble tap DOWN to load these shards into your bow\nShards fired from bows have high velocity and damage": "隨時間累積強力琉璃碎片\n連按兩下向下鍵，將碎片裝入弓中\n射出的碎片速度快、傷害高"
+  },
+  "StarlightRiver.Content.NPCs.Corruption.Dweller|SetBestiary": {
+    "They have evolved to camoflauge themselves as trees, and use this ability to ambush unsuspecting victims in comical fashion. The laugh just sells the point.": "@Mods.StarlightRiverTraditionalChinese.Bestiary.Dweller"
+  },
+  "StarlightRiver.Content.NPCs.Corruption.SoulNibbler|SetBestiary": {
+    "These tiny pests take after their larger bretheren, floating eerily and swarming any foolish enough to come near their tiny, but awfully sharp, fangs.": "@Mods.StarlightRiverTraditionalChinese.Bestiary.SoulNibbler"
+  },
+  "StarlightRiver.Content.NPCs.Dungeon.CrescentCaster|SetBestiary": {
+    "As the first in a long line of dead wizards, this one has had ample time to practice magic. Using its crescent staff, this fiend generates Barrier for all nearby foes - but is immobile while doing so.": "@Mods.StarlightRiverTraditionalChinese.Bestiary.CrescentCaster"
+  },
+  "StarlightRiver.Content.NPCs.Forest.Blover|SetBestiary": {
+    "Blovers are clover-based plants that harness the ambient mana during particularly windy days to spin their fan-shaped leaves at approaching creatures. They are immobile, and would serve as a good form of defense if one were to discover a way to move or perhaps plant one.": "@Mods.StarlightRiverTraditionalChinese.Bestiary.Blover"
+  },
+  "StarlightRiver.Content.NPCs.Forest.ClearSlime|SetBestiary": {
+    "Clear slimes may look like your garden variety slime, but they pack a much bigger punch! Get too close to one and it will give you a personal demonstration of the explosive properties of gel.": "@Mods.StarlightRiverTraditionalChinese.Bestiary.ClearSlime"
+  },
+  "StarlightRiver.Content.NPCs.Forest.Warbanner|SetBestiary": {
+    "An artifact from battles past, this cursed sign still inspires others with the enraging spirit of battle to this day.": "@Mods.StarlightRiverTraditionalChinese.Bestiary.Warbanner"
+  },
+  "StarlightRiver.Content.NPCs.Misc.Fogbinder|SetBestiary": {
+    "They call it... The fogbinder. Appearing during thunderstorms, this being is very Spooky, Demented, Demonic, Hellish, and Evil.": "@Mods.StarlightRiverTraditionalChinese.Bestiary.Fogbinder"
+  },
+  "StarlightRiver.Content.NPCs.Misc.LootWraith|SetBestiary": {
+    "The tortured souls of adventurers obsessed with treasure, forever cursed in death to protect the only thing they cared about in life": "@Mods.StarlightRiverTraditionalChinese.Bestiary.LootWraith"
+  },
+  "StarlightRiver.Content.NPCs.Moonstone.AngryCrescent|SetBestiary": {
+    "A chunk of the moon possessed with hatred for you. These creatures will stop at nothing to protect their home.": "@Mods.StarlightRiverTraditionalChinese.Bestiary.AngryCrescent"
+  },
+  "StarlightRiver.Content.NPCs.Moonstone.Dreamprism|SetBestiary": {
+    "These anomalous beings are a collection of previously lifeless rocks possessed by the hopes and dreams of the collective subconscious.": "@Mods.StarlightRiverTraditionalChinese.Bestiary.Dreamprism"
+  },
+  "StarlightRiver.Content.NPCs.Snow.Snoobel|SetBestiary": {
+    "A curious but cruel creature, the snoobel wanders the frozen caverns, using its trunk as an instrument of absolute death.": "@Mods.StarlightRiverTraditionalChinese.Bestiary.Snoobel"
+  },
+  "StarlightRiver.Content.NPCs.Starlight.Alican|SetBestiary": {
+    "Isn't it a bit rude of you to put me in here?": "@Mods.StarlightRiverTraditionalChinese.Bestiary.Alican"
+  },
+  "StarlightRiver.Content.NPCs.TownUpgrade.GuideUpgrade|.ctor": {
+    "[PH]Guide Quest": "［暫名］嚮導任務",
+    "No description": "尚無說明",
+    "Rift Crafting": "裂隙製作"
+  },
+  "StarlightRiver.Content.NPCs.TownUpgrade.GuideUpgrade|ClickButton": {
+    "No message": "尚無訊息"
+  },
+  "StarlightRiver.Content.NPCs.TownUpgrade.LockedUpgrade|ClickButton": {
+    "Seek the voidsmith in hell for more information...": "去地獄尋找虛空鍛匠，他知道得更多……"
+  },
+  "StarlightRiver.Content.NPCs.TownUpgrade.MerchantUpgrade|.ctor": {
+    "[PH]Merchant Quest": "［暫名］商人任務",
+    "No Description": "尚無說明",
+    "[PH]Upgraded Merchant Action": "［暫名］商人升級後的互動",
+    "[PH]Upgraded merchant": "［暫名］升級商人"
+  },
+  "StarlightRiver.Content.NPCs.TownUpgrade.MerchantUpgrade|ClickButton": {
+    "No message": "尚無訊息"
+  },
+  "StarlightRiver.Content.NPCs.Underground.GloomSlime|SetBestiary": {
+    "These drab dribbling droplets descend devilishly after dusk, deep in the depths of doom.": "@Mods.StarlightRiverTraditionalChinese.Bestiary.GloomSlime"
+  },
+  "StarlightRiver.Content.NPCs.Vitric.BoomBug|SetBestiary": {
+    "A swarming insect found in the Vitric Desert. Rapidly calls forth its lesser bretheren as a means of attack, flying close to their target before detonating their molten nectar to burn and cook their prey.": "@Mods.StarlightRiverTraditionalChinese.Bestiary.BoomBug"
+  },
+  "StarlightRiver.Content.NPCs.Vitric.CoolmiteLarge|SetBestiary": {
+    "Even through the power of Shimmer, this form of Magmite is so hot that its heat is partially retained. Although its rotund crystal body remains mesmerizing to all that behold it, it seems quite perturbed that it has lost its magnificent swirls.": "@Mods.StarlightRiverTraditionalChinese.Bestiary.CoolmiteLarge"
+  },
+  "StarlightRiver.Content.NPCs.Vitric.CoolmitePassive|SetBestiary": {
+    "Through the power of Shimmer, this form of Magmite has magically cooled down to safe temperatures without rendering itself immobile. Unfortunately, this is a rather chilly temperature for a creature used to being submerged in lava, so they go to great lengths to heat themselves back up.": "@Mods.StarlightRiverTraditionalChinese.Bestiary.CoolmitePassive"
+  },
+  "StarlightRiver.Content.NPCs.Vitric.CoolmiteSmol|SetBestiary": {
+    "Through the power of Shimmer, this form of Magmite has been cooled into a crystalized shard of sentient magma. Even though this leaves the magmite harmless to other creatures, this rigid form actually hinders its endless curiosity as it can no longer fit itself into small spaces.": "@Mods.StarlightRiverTraditionalChinese.Bestiary.CoolmiteSmol"
+  },
+  "StarlightRiver.Content.NPCs.Vitric.CrystalPopper|SetBestiary": {
+    "A territorial bat, related to the Sandviper. It launches itself into the air when startled, accompanied with a burst of its nesting crystals towards any nearby foes.": "@Mods.StarlightRiverTraditionalChinese.Bestiary.CrystalPopper"
+  },
+  "StarlightRiver.Content.NPCs.Vitric.CrystalSlime|HitEffect": {
+    "Dash into me first!": "先朝我衝刺！"
+  },
+  "StarlightRiver.Content.NPCs.Vitric.CrystalSlime|SetBestiary": {
+    "An extremely elusive specimen. It's taken in a large amount of crystals and Starlight energy, forming a priceless coating over its membrane. Anyone that finds an intact one should be extremely careful not to break it, for it's likely they will never encounter it again.": "@Mods.StarlightRiverTraditionalChinese.Bestiary.CrystalSlime"
+  },
+  "StarlightRiver.Content.NPCs.Vitric.Gauntlet.FlyingGruntConstruct|SetBestiary": {
+    "One of the Glassweaver's constructs. An already formidable duelist, made airborne - speed is war.": "@Mods.StarlightRiverTraditionalChinese.Bestiary.FlyingGruntConstruct"
+  },
+  "StarlightRiver.Content.NPCs.Vitric.Gauntlet.FlyingPelterConstruct|SetBestiary": {
+    "One of the Glassweaver's constructs. Shares its ground variant's fragility, but it's wings grant it unparalleled vantage.": "@Mods.StarlightRiverTraditionalChinese.Bestiary.FlyingPelterConstruct"
+  },
+  "StarlightRiver.Content.NPCs.Vitric.Gauntlet.GruntConstruct|SetBestiary": {
+    "One of the Glassweaver's constructs. Uses its small stature and curved blade to menace challengers up close.": "@Mods.StarlightRiverTraditionalChinese.Bestiary.GruntConstruct"
+  },
+  "StarlightRiver.Content.NPCs.Vitric.Gauntlet.JuggernautConstruct|SetBestiary": {
+    "One of the Glassweaver's constructs. This sturdy brute will often use its allies as projectiles when out of smashing range.": "@Mods.StarlightRiverTraditionalChinese.Bestiary.JuggernautConstruct"
+  },
+  "StarlightRiver.Content.NPCs.Vitric.Gauntlet.PelterConstruct|SetBestiary": {
+    "One of the Glassweaver's constructs. Relatively fragile, it draws intricate arrows from its own molten body.": "@Mods.StarlightRiverTraditionalChinese.Bestiary.PelterConstruct"
+  },
+  "StarlightRiver.Content.NPCs.Vitric.Gauntlet.ShieldConstruct|SetBestiary": {
+    "One of the Glassweaver's constructs. Once its spiked shield is dug into the ground, this stalwart protector is immovable.": "@Mods.StarlightRiverTraditionalChinese.Bestiary.ShieldConstruct"
+  },
+  "StarlightRiver.Content.NPCs.Vitric.Gauntlet.SupporterConstruct|SetBestiary": {
+    "One of the Glassweaver's constructs. Channels its power to strengthen its allies' glass bodies. This may result in a power surge.": "@Mods.StarlightRiverTraditionalChinese.Bestiary.SupporterConstruct"
+  },
+  "StarlightRiver.Content.NPCs.Vitric.Gauntlet.TempleCondition|GetConditionDescription": {
+    "When killed inside the vitric forge": "在琉晶鍛爐內擊敗時"
+  },
+  "StarlightRiver.Content.NPCs.Vitric.LesserFirebug|SetBestiary": {
+    "A lesser form of the Firebug, these are at the bottom of the nest's heirarchy. They are regularly sent to their deaths in order to detonate their own bodys to help the hive hunt.": "@Mods.StarlightRiverTraditionalChinese.Bestiary.LesserFirebug"
+  },
+  "StarlightRiver.Content.NPCs.Vitric.MagmiteLarge|SetBestiary": {
+    "A matured magmite, covered with intricate patterns and swirls from the slow cooling of its body. Most creatures dare not approach to admire its magnificence, as it still still brilliantly burns thousands of degrees.": "@Mods.StarlightRiverTraditionalChinese.Bestiary.MagmiteLarge"
+  },
+  "StarlightRiver.Content.NPCs.Vitric.MagmitePassive|SetBestiary": {
+    "A barely-sentient bundle of magma, closely related to slimes. Harbors absolutely zero animosity towards anything ever, and would get along well with just about any creature if it weren't for its body being thousands of degrees hotter than they would prefer.": "@Mods.StarlightRiverTraditionalChinese.Bestiary.MagmitePassive"
+  },
+  "StarlightRiver.Content.NPCs.Vitric.MagmiteSmol|SetBestiary": {
+    "A tiny sentient drop of magma freshly born from the pools of molten glass. Harbors endless curiosity towards everything and everyone it comes across, but it doesn't yet realize that its body is hundreds of degrees hotter than most living things can bear.": "@Mods.StarlightRiverTraditionalChinese.Bestiary.MagmiteSmol"
+  },
+  "StarlightRiver.Content.NPCs.Vitric.Snake|SetBestiary": {
+    "A territorial species found nesting in the sands of the Vitric Desert. Approach with caution - they are passive only until one encroaches upon their territory.": "@Mods.StarlightRiverTraditionalChinese.Bestiary.Snake"
+  },
+  "StarlightRiver.Content.Pickups.ForbiddenWindsPickup|GetHint": {
+    "A dense conflux of Starlight energy... could this be the tangle Alican mentioned?": "濃密的星光匯聚於此……這就是艾莉坎說的能量團嗎？"
+  },
+  "StarlightRiver.Content.Prefixes.Accessory.Cursed.Carnal+<GetTooltipLines>d__7|MoveNext": {
+    "20% reduced critical strike damage": "暴擊傷害降低 20%",
+    "+8% {{Inoculation}}": "{{抗性接種}} +8%",
+    "+10 maximum life": "最大生命 +10"
+  },
+  "StarlightRiver.Content.Prefixes.Accessory.Cursed.Crystalline+<GetTooltipLines>d__7|MoveNext": {
+    "+4 defense": "防禦 +4",
+    "+3% damage resistance": "傷害抗性 +3%",
+    "-10% movement speed": "移動速度 -10%"
+  },
+  "StarlightRiver.Content.Prefixes.Accessory.Cursed.Eldritch+<GetTooltipLines>d__7|MoveNext": {
+    "+40 maximum {{Barrier}}": "{{屏障}}上限 +40",
+    "+5% {{Barrier}} effectiveness": "{{屏障}}效能 +5%",
+    "-6 defense": "防禦 -6"
+  },
+  "StarlightRiver.Content.Prefixes.Accessory.Cursed.Ephemeral+<GetTooltipLines>d__7|MoveNext": {
+    "+15% movement speed": "移動速度 +15%",
+    "-20 maximum life": "最大生命 -20"
+  },
+  "StarlightRiver.Content.Prefixes.Accessory.Cursed.Occult+<GetTooltipLines>d__7|MoveNext": {
+    "+60 maximum mana": "最大魔力 +60",
+    "-25 mana regeneration": "魔力再生 -25"
+  },
+  "StarlightRiver.Content.Prefixes.Accessory.Cursed.Reckless+<GetTooltipLines>d__7|MoveNext": {
+    "+8% damage": "傷害 +8%",
+    "-4 defense": "防禦 -4"
+  },
+  "StarlightRiver.Content.Prefixes.Accessory.Cursed.Sapping+<GetTooltipLines>d__7|MoveNext": {
+    "+10 mana regeneration": "魔力再生 +10",
+    "-2% damage": "傷害 -2%",
+    "-2% critical strike chance": "暴擊率 -2%",
+    "-2 defense": "防禦 -2"
+  },
+  "StarlightRiver.Content.Prefixes.Accessory.Cursed.Unfaithful+<GetTooltipLines>d__7|MoveNext": {
+    "+6% critical strike chance": "暴擊率 +6%",
+    "-5% damage": "傷害 -5%"
+  },
+  "StarlightRiver.Content.Prefixes.Accessory.DefensivePrefix|.ctor": {
+    "+8 maximum {{Barrier}}": "{{屏障}}上限 +8"
+  },
+  "StarlightRiver.Content.Prefixes.Accessory.DoTResistPrefix1|.ctor": {
+    "+2% {{Inoculation}}": "{{抗性接種}} +2%"
+  },
+  "StarlightRiver.Content.Prefixes.Accessory.DoTResistPrefix2|.ctor": {
+    "+4% {{Inoculation}}": "{{抗性接種}} +4%"
+  },
+  "StarlightRiver.Content.Prefixes.Accessory.DoTResistPrefix3|.ctor": {
+    "+5% {{Inoculation}}": "{{抗性接種}} +5%"
+  },
+  "StarlightRiver.Content.Prefixes.Accessory.LayeredPrefix|.ctor": {
+    "+4 maximum {{Barrier}}": "{{屏障}}上限 +4"
+  },
+  "StarlightRiver.Content.Prefixes.Accessory.PlatedPrefix|.ctor": {
+    "+12 maximum {{Barrier}}": "{{屏障}}上限 +12"
+  },
+  "StarlightRiver.Content.Prefixes.Accessory.ReinforcedPrefix|.ctor": {
+    "+16 maximum {{Barrier}}": "{{屏障}}上限 +16"
+  },
+  "StarlightRiver.Content.Prefixes.Accessory.Relic.Flawless+<GetTooltipLines>d__7|MoveNext": {
+    "Reduces damage taken by 10%": "所受傷害降低 10%",
+    "+8 Defense": "防禦 +8",
+    "+15% {{Inoculation}}": "{{抗性接種}} +15%"
+  },
+  "StarlightRiver.Content.Prefixes.Accessory.Relic.Hextouched+<GetTooltipLines>d__7|MoveNext": {
+    "Increases your max number of minions by 1": "僕從數量上限增加 1",
+    "Increases your max number of sentries by 1": "哨兵數量上限增加 1",
+    "5% increased summon damage": "召喚傷害提高 5%"
+  },
+  "StarlightRiver.Content.Prefixes.Accessory.Relic.Perfected+<GetTooltipLines>d__7|MoveNext": {
+    "6% increased critical strike chance": "暴擊率提高 6%",
+    "25% increased critical strike damage": "暴擊傷害提高 25%"
+  },
+  "StarlightRiver.Content.Prefixes.Accessory.Relic.Starborn+<GetTooltipLines>d__7|MoveNext": {
+    "Increases maximum mana by 50": "最大魔力增加 50 點",
+    "Increases maximum starlight by 1": "星光上限增加 1 點"
+  },
+  "StarlightRiver.Content.Prefixes.Accessory.StaminaPrefix1|.ctor": {
+    "+1 Starlight regeneration": "星光再生 +1"
+  },
+  "StarlightRiver.Content.Prefixes.Accessory.StaminaPrefix2|.ctor": {
+    "+2 Starlight regeneration": "星光再生 +2"
+  },
+  "StarlightRiver.Content.Prefixes.Accessory.StaminaPrefix3|.ctor": {
+    "+3 Starlight regeneration": "星光再生 +3"
+  },
+  "StarlightRiver.Content.Prefixes.Accessory.StaminaPrefix4|.ctor": {
+    "+4 Starlight regeneration": "星光再生 +4"
+  },
+  "StarlightRiver.Content.Prefixes.CombatMountPrefixes.Feral+<GetTooltipLines>d__1|MoveNext": {
+    "+35% Attack Speed": "攻擊速度 +35%",
+    "-50% Secondary Cooldown Recovery": "次要攻擊冷卻恢復速度 -50%"
+  },
+  "StarlightRiver.Content.Prefixes.CombatMountPrefixes.Jumpy+<GetTooltipLines>d__1|MoveNext": {
+    "+15% Attack Speed": "攻擊速度 +15%",
+    "+10% Movement Speed": "移動速度 +10%"
+  },
+  "StarlightRiver.Content.Prefixes.CombatMountPrefixes.Tanklike+<GetTooltipLines>d__1|MoveNext": {
+    "+25% Attack Speed": "攻擊速度 +25%",
+    "+25% Secondary Cooldown Recovery": "次要攻擊冷卻恢復速度 +25%",
+    "-40% Movement Speed": "移動速度 -40%"
+  },
+  "StarlightRiver.Content.Tiles.BaseTypes.ProximityActivatedPylon|ValidTeleportCheck_DestinationPostCheck": {
+    "This pylon is dormant...": "這座晶塔尚未甦醒……"
+  },
+  "StarlightRiver.Content.Tiles.Misc.PatreonPlaque|PostDraw": {
+    "This temple stands by the efforts of the weavers of starlight engraved here:": "這座神殿得以屹立，有賴於下列將名字刻在此處的織星者：",
+    "Starlit Travelers": "星光旅人",
+    "Starlit Scholars": "星光學者"
+  },
+  "StarlightRiver.Content.Tiles.Permafrost.DoorBombShooter|SpecialDraw": {
+    "Place blocks on": "請在此放置物塊"
+  },
+  "StarlightRiver.Content.Tiles.Starlight.StarlightPylon|ValidTeleportCheck_DestinationPostCheck": {
+    "This pylon is dormant...": "這座晶塔尚未甦醒……"
+  },
+  "StarlightRiver.Content.Tiles.Underground.EvasionShrineBullets.EvasionProjectile|OnHitPlayer": {
+    "Skill issue.": "還得再練練。"
+  },
+  "StarlightRiver.Content.Tiles.Underground.ShrineTile|RightClick": {
+    "The shrine has gone dormant...": "神龕已陷入沉寂……"
+  },
+  "StarlightRiver.Content.Tiles.Vitric.Temple.EntranceDoor|GetHint": {
+    "The monolithic door does not budge. You need a key...": "這扇沉重的門紋絲不動。你需要一把鑰匙……"
+  },
+  "StarlightRiver.Content.Tiles.Vitric.Temple.GearPuzzle.GearPuzzleOrigin|RightClick": {
+    "Origin gear at (": "已將位於（",
+    ") designated as gear puzzle origin for this world!": "）的齒輪設為這個世界的齒輪謎題起點！"
+  },
+  "StarlightRiver.Core.Loaders.TileLoading.GenericBed|RightClick": {
+    "Spawn point removed!": "已移除出生點！",
+    "Spawn point set!": "已設定出生點！"
+  },
+  "StarlightRiver.Core.Loaders.TileLoading.GenericClock|RightClick": {
+    "Time: ": "時間："
+  },
+  "StarlightRiver.Core.MedalPlayer|ProbeMedal": {
+    "Medal earned!": "獲得勳章！"
+  },
+  "StarlightRiver.Core.RecipeGroups.GemRecipeGroup+<>c|<AddRecipeGroups>b__0_0": {
+    " Gemstone": "寶石"
+  },
+  "StarlightRiver.Core.StarlightItem|ModifyTooltips": {
+    " critical strike damage": "暴擊傷害"
+  },
+  "StarlightRiver.Core.StarlightPlayer|OnEnterWorld": {
+    "Warning - Master Mode": "大師模式提醒",
+    "Starlight River has unique behavior for its bosses in Master Mode. This behavior is intended to be immensely difficult over anything else, and assumes a high amount of knowldge about both the mod and base game. Starlight River Master Mode is not intended for a first playthrough. Starlight River Master Mode is not intended to be fair. Starlight River Master Mode is not intended to be fun for everyone. Please remember that the health, both physical and mental, of yourself and those around you is far more important than this game or anything inside of it.": "星光之河的 Boss 在大師模式中有獨特的行動方式，難度極高。這個模式預設你已熟悉原版遊戲及本模組，不建議初次遊玩時選用。它既不追求公平，也未必適合每個人。請記住，你與身邊人的身心健康，遠比任何遊戲內容重要。",
+    "Dont show again": "不再顯示"
+  },
+  "StarlightRiver.Core.StarlightWorld|AnkhChestPass": {
+    "Hiding ancient secrets": "藏起遠古祕密"
+  },
+  "StarlightRiver.Core.StarlightWorld|BigTreeGen": {
+    "Planting big trees...": "種下大樹……"
+  },
+  "StarlightRiver.Core.StarlightWorld|BouncyMushroomGen": {
+    "Making the mushroom biome fun": "為蘑菇群落增添彈性"
+  },
+  "StarlightRiver.Core.StarlightWorld|DesertGen": {
+    "Making the desert starlit...": "讓星光灑落沙漠……"
+  },
+  "StarlightRiver.Core.StarlightWorld|DropPodGen": {
+    "Crashing alien tech...": "讓外星科技墜落……"
+  },
+  "StarlightRiver.Core.StarlightWorld|DungeonGen": {
+    "Caging starlight...": "將星光封入牢籠……"
+  },
+  "StarlightRiver.Core.StarlightWorld|ForestHerbGen": {
+    "Planting the forest...": "栽植森林……"
+  },
+  "StarlightRiver.Core.StarlightWorld|PermafrostGen": {
+    "Permafrost generation": "塑造永凍之地"
+  },
+  "StarlightRiver.Core.StarlightWorld|SeaSaltPass": {
+    "Adding Salt": "撒上海鹽"
+  },
+  "StarlightRiver.Core.StarlightWorld|SurfaceItemPass": {
+    "Placing treasures": "埋藏珍寶"
+  },
+  "StarlightRiver.Core.StarlightWorld|TwistSwordGen": {
+    "Mounting weaponry": "架設武器"
+  },
+  "StarlightRiver.Core.StarlightWorld|VitricGen": {
+    "Digging the Vitric Desert": "開鑿琉晶沙漠",
+    "Melting Glass": "熔製琉璃"
+  },
+  "StarlightRiver.Core.Systems.BossRushSystem.BossRushPlayer|OnEnterWorld": {
+    "Make sure to equip yourself properly before attempting this trial!": "進入試煉前，請先穿戴好裝備！",
+    "WARNING": "提醒"
+  },
+  "StarlightRiver.Core.Systems.BossRushSystem.BossRushSystem|PostDrawInterface": {
+    "Score: ": "分數："
+  },
+  "StarlightRiver.Core.Systems.BossRushSystem.HushArmorSystem|UpdateUI": {
+    "Adapative damage resistance stats:": "自適應傷害抗性數據：",
+    "Current resistance: ": "當前抗性：",
+    "Perfect resistance: ": "完美抗性：",
+    "unadjusted DPS estimate: ": "未調整的每秒傷害估計：",
+    "adjusted DPS estimate: ": "調整後的每秒傷害估計：",
+    "DPS target: ": "目標每秒傷害：",
+    "Highest DPS: ": "最高每秒傷害：",
+    "Resistance limit: ": "抗性上限："
+  },
+  "StarlightRiver.Core.Systems.DebugGlobalItem|ModifyTooltips": {
+    "[DISABLED]\n{{Debug}} only": "[已停用]\n僅供{{除錯}}使用"
+  },
+  "StarlightRiver.Core.Systems.DebugSystem|DrawDebugMenu": {
+    "Debug mode enabled!": "除錯模式已啟用！"
+  },
+  "StarlightRiver.Core.Systems.KeywordSystem.BuffKeywordScanner+<>c__DisplayClass6_0|<PreDrawTooltip>b__2": {
+    "Max stacks: ": "堆疊上限："
+  },
+  "StarlightRiver.Core.Systems.KeywordSystem.BuffKeywordScanner|ModifyTooltips": {
+    "Grants {{BUFF:": "賦予{{BUFF:",
+    "[c/AAAAAA:Press UP for more info]": "[c/AAAAAA:按住上鍵查看詳情]"
+  },
+  "StarlightRiver.Core.Systems.KeywordSystem.KeywordScanner|ModifyTooltips": {
+    "[c/AAAAAA:Press UP for more info]": "[c/AAAAAA:按住上鍵查看詳情]"
+  },
+  "StarlightRiver.Content.Archaeology.ArchaeologyMapLayer|Draw": {
+    "Artifact": "遺物"
+  },
+  "StarlightRiver.Content.GUI.SubmitButton|Draw": {
+    "Submit": "交付"
+  }
+}

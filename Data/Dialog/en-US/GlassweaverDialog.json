@@ -1,0 +1,326 @@
+[
+  {
+    "Key": "Intro1",
+    "Title": "？？？",
+    "Body": "啊，你總算找到我了。來看貨的？我的訂單已經排滿，不過價錢對了，總有商量的餘地。還是說……瞧你盯著我那眼神……莫非你是我的仰慕者？",
+    "Buttons": [
+      {
+        "Key": "Intro2",
+        "Text": "什麼？不是。"
+      }
+    ]
+  },
+  {
+    "Key": "Intro2",
+    "Title": "織璃匠",
+    "Body": "我……什、什麼？什麼叫「剛好逛到這裡」？哪有人無緣無故來見傳奇織璃匠，還偏偏在我的鍛爐外頭碰面！這一定是……命運！",
+    "Buttons": [
+      {
+        "Key": "Intro3",
+        "Text": "……"
+      }
+    ]
+  },
+  {
+    "Key": "Intro3",
+    "Title": "織璃匠",
+    "Body": "對、對，其實我最近遇上了一點麻煩。很難相信吧？我？有麻煩？可我確實需要像你這般膽大的人來幫忙。你就當這是……一份任務。冒險者都愛接任務，對吧？",
+    "Buttons": [
+      {
+        "Key": "Intro4",
+        "Text": "……"
+      }
+    ]
+  },
+  {
+    "Key": "Intro4",
+    "Title": "織璃匠",
+    "Body": "我是藝術家，水晶就是我手裡的顏料。要把水晶塑出好形狀，得用上相當厲害的設備。這個嘛，怎麼說呢……我大概有一陣子忘了保養鍛爐裡的工具。也才幾百年。別那樣看我。",
+    "Buttons": [
+      {
+        "Key": "Intro5",
+        "Text": "……"
+      }
+    ]
+  },
+  {
+    "Key": "Intro5",
+    "Title": "織璃匠",
+    "Body": "你經驗尚淺，沒看出來也不怪你。依我看，再過幾年岩漿渠就會蝕穿，爐心也會垮掉。所以我勤勤懇懇地在附近物色了一座鍛爐神殿。麻煩就麻煩在，那裡說不定比我這兒還破！",
+    "Buttons": [
+      {
+        "Key": "Intro6",
+        "Text": "……"
+      }
+    ]
+  },
+  {
+    "Key": "Intro6",
+    "Title": "織璃匠",
+    "Body": "英俊、睿智、心地善良的探險家呀！如果你敢進去把鍛爐修好，在裡面找到的東西就都歸你。",
+    "Buttons": [
+      {
+        "Key": "Intro7",
+        "Text": "好啊。"
+      }
+    ]
+  },
+  {
+    "Key": "Intro7",
+    "Title": "織璃匠",
+    "Body": "不——等等！你不能就這樣闖進去，得有[c/FFFFAA:鑰匙]。我的信任和水晶可不能交錯人！覺得自己夠強了，就堂堂正正地向我挑戰。我會用[c/FF9999:織璃匠的試煉]驗驗你的真本事！別讓我等太久！",
+    "Buttons": [
+      {
+        "Key": "End",
+        "Code": "SyncGlassweaver",
+        "Text": "回頭見。"
+      }
+    ]
+  },
+  {
+    "Key": "Challenge1",
+    "Title": "織璃匠",
+    "Body": "你總算準備好面對[c/FF9999:織璃匠的試煉]了？老實說，很難看出來，你們一個個都這麼瘦小。",
+    "Buttons": [
+      {
+        "Key": "End",
+        "Code": "StartBossfight",
+        "Text": "我準備好了。"
+      },
+      {
+        "Key": "End",
+        "Text": "關閉"
+      }
+    ]
+  },
+  {
+    "Key": "Challenge2",
+    "Title": "織璃匠",
+    "Body": "冒險者，你回來了！要挑戰[c/FF9999:織璃匠的試煉]，還是單純來瞻仰我的傑作？",
+    "Buttons": [
+      {
+        "Key": "End",
+        "Code": "StartBossfight",
+        "Text": "我準備好了。"
+      },
+      {
+        "Key": "End",
+        "Text": "關閉"
+      }
+    ]
+  },
+  {
+    "Key": "Challenge3",
+    "Title": "織璃匠",
+    "Body": "啊，我命中註定的勇士！來參加[c/FF9999:織璃匠的試煉]，證明你的身手了？",
+    "Buttons": [
+      {
+        "Key": "End",
+        "Code": "StartBossfight",
+        "Text": "我準備好了。"
+      },
+      {
+        "Key": "End",
+        "Text": "關閉"
+      }
+    ]
+  },
+  {
+    "Key": "AfterFight1",
+    "Title": "織璃匠",
+    "Body": "恭喜，你把我幾十年的心血砸了個精光！這事我確實該再想想。本來還打算讓它們幫你清理鍛爐……算了，相信你有辦法。我先說說裡面的情況。",
+    "Buttons": [
+      {
+        "Key": "AfterFight2",
+        "Text": "……"
+      }
+    ]
+  },
+  {
+    "Key": "AfterFight2",
+    "Title": "織璃匠",
+    "Body": "神殿中心的鍛爐分成兩間。[c/AAAAFF:機房]裡的[c/88FFFF:齒輪]錯了位，[c/AAAAFF:主鍛爐]那邊用來加熱的[c/FFAA88:光束]也被擋住了。要進底層的寶庫，得先讓兩邊重新運轉。",
+    "Buttons": [
+      {
+        "Key": "AfterFight3",
+        "Text": "……"
+      }
+    ]
+  },
+  {
+    "Key": "AfterFight3",
+    "Title": "織璃匠",
+    "Body": "那個[c/DDBBFF:長羽毛的傢伙]對寶庫裡的[c/AAF0FF:某樣東西]很有興趣……我也不清楚是什麼，橫豎不可能比我的作品重要。",
+    "Buttons": [
+      {
+        "Key": "AfterFight4",
+        "Text": "……"
+      }
+    ]
+  },
+  {
+    "Key": "AfterFight4",
+    "Title": "織璃匠",
+    "Body": "總之，底下應該還有些[c/77FFCC:剩餘的琉璃]。即使是你這樣的外行，用個[c/DDDDDD:砧]之類的東西也能把它塑成形。做份小小的供品，引出[c/FF9999:哨衛]，打倒它，我的鍛爐就能物歸原主了！",
+    "Buttons": [
+      {
+        "Key": "AfterFight5",
+        "Text": "……"
+      }
+    ]
+  },
+  {
+    "Key": "AfterFight5",
+    "Title": "織璃匠",
+    "Body": "怎麼那樣看我？我沒提過[c/FF9999:哨衛]嗎？啊。它只是條……稍微大了點的陶蛇。就這樣。它才沒有[c/AAF0FF:受星光強化的水晶]，更不會一口氣把你熔了……總之……等它不在了再來找我。",
+    "Buttons": [
+      {
+        "Key": "AfterFight6",
+        "Text": "……"
+      }
+    ]
+  },
+  {
+    "Key": "AfterFight6",
+    "Title": "織璃匠",
+    "Body": "對了，這是[c/FFFFAA:鑰匙]。你怎麼突然一臉不安？快去把我的鍛爐神殿拿回來！",
+    "Buttons": [
+      {
+        "Key": "End",
+        "Code": "SpawnKey",
+        "Text": "再見！"
+      }
+    ]
+  },
+  {
+    "Key": "Key1",
+    "Title": "織璃匠",
+    "Body": "看來你還沒清掉那個[c/FF9999:哨衛]。杵在那兒做什麼？站在這裡是我的工作，我忙著呢！",
+    "Buttons": [
+      {
+        "Key": "End",
+        "Code": "SpawnKey",
+        "Text": "我需要一把鑰匙。"
+      },
+      {
+        "Key": "End",
+        "Code": "StartBossfight",
+        "Text": "再比一場。"
+      },
+      {
+        "Key": "End",
+        "Text": "告辭。"
+      }
+    ]
+  },
+  {
+    "Key": "Key2",
+    "Title": "織璃匠",
+    "Body": "你沒別的正事可做嗎？比如把我鍛爐裡的[c/FF9999:哨衛]趕出去？",
+    "Buttons": [
+      {
+        "Key": "End",
+        "Code": "SpawnKey",
+        "Text": "我需要一把鑰匙。"
+      },
+      {
+        "Key": "End",
+        "Code": "StartBossfight",
+        "Text": "再比一場。"
+      },
+      {
+        "Key": "End",
+        "Text": "告辭。"
+      }
+    ]
+  },
+  {
+    "Key": "Key3",
+    "Title": "織璃匠",
+    "Body": "冒險者！你這麼快就打倒[c/FF9999:哨衛]了？簡直是奇蹟！哦。哦，還沒啊。當我沒說。去去去。",
+    "Buttons": [
+      {
+        "Key": "End",
+        "Code": "SpawnKey",
+        "Text": "我需要一把鑰匙。"
+      },
+      {
+        "Key": "End",
+        "Code": "StartBossfight",
+        "Text": "再比一場。"
+      },
+      {
+        "Key": "End",
+        "Text": "告辭。"
+      }
+    ]
+  },
+  {
+    "Key": "Moving1",
+    "Title": "織璃匠",
+    "Body": "剛才那聲慘叫震碎了我一半的作品。就憑這點，我猜你已經「處理」掉[c/FF9999:哨衛]了。我很快就搬過去。",
+    "Buttons": [
+      {
+        "Key": "Moving2",
+        "Text": "……"
+      }
+    ]
+  },
+  {
+    "Key": "Moving2",
+    "Title": "織璃匠",
+    "Body": "過個一天左右，到神殿來找我。你替我打掃了屋子，我便替你做件[c/AAF0FF:特別的東西]當謝禮。",
+    "Buttons": [
+      {
+        "Key": "End",
+        "Code": "SetFlagForMove",
+        "Text": "再見！"
+      }
+    ]
+  },
+  {
+    "Key": "Infusion1",
+    "Title": "織璃匠",
+    "Body": "又見面了！恭迎你來到我的新居。我已經開始在這裡施展才華了。看你右手邊那座美得不得了的琉璃晶塔！",
+    "Buttons": [
+      {
+        "Key": "Infusion2",
+        "Text": "真是了不起……"
+      }
+    ]
+  },
+  {
+    "Key": "Infusion2",
+    "Title": "織璃匠",
+    "Body": "啊，對，確實了不起……話說回來，我還欠你一份酬勞。我們那位[c/DDBBFF:長羽毛的朋友]早些時候來過，留下一張圖紙，說你一定有興趣。我就擅作主張，替你做出來了。",
+    "Buttons": [
+      {
+        "Key": "Infusion3",
+        "Text": "……"
+      }
+    ]
+  },
+  {
+    "Key": "Infusion3",
+    "Title": "織璃匠",
+    "Body": "你若有材料，我還有幾個點子，能做點……不同的款式。若有興趣，我的鍛爐隨時為你效勞。",
+    "Buttons": [
+      {
+        "Key": "End",
+        "Code": "GiveInfusion",
+        "Text": "告辭。"
+      }
+    ]
+  },
+  {
+    "Key": "NoMore",
+    "Title": "織璃匠",
+    "Body": "又見面了！特地挑我幹活的時候來分我的心？",
+    "Buttons": [
+      {
+        "Key": "End",
+        "Text": "告辭。"
+      }
+    ]
+  }
+]

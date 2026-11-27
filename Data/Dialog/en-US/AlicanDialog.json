@@ -1,0 +1,112 @@
+[
+  {
+    "Key": "Intro1",
+    "Title": "？？？",
+    "Body": "哎呀，看看是誰找到路進來了！我果然沒看錯，你很能打嘛。你剛打倒的那傢伙，體內一定流著不少[c/AAF0FF:星光]，一倒下就讓晶塔重新運轉了。",
+    "Buttons": [
+      {
+        "Key": "Intro2",
+        "Text": "你是誰？"
+      }
+    ]
+  },
+  {
+    "Key": "Intro2",
+    "Title": "艾莉坎",
+    "Body": "啊！忘了自我介紹。我叫艾莉坎，是個……這麼說吧，我研究這地方和[c/AAF0FF:星光]的關係已經有一段時間了。你應該看過附近的遺跡吧？這座觀星臺也是其中之一。據我所知，很久以前有人用它們來操縱[c/AAF0FF:星光]。",
+    "Buttons": [
+      {
+        "Key": "Intro3",
+        "Text": "星光？"
+      }
+    ]
+  },
+  {
+    "Key": "Intro3",
+    "Title": "艾莉坎",
+    "Body": "你看見天上那條發光的長河了嗎？他們叫它[c/AAF0FF:星光之河]。這些裝置能引河裡的光穿過身體，藉此施展奇蹟。",
+    "Buttons": [
+      {
+        "Key": "Intro4",
+        "Text": "聽起來……有點危險？"
+      },
+      {
+        "Key": "Intro4",
+        "Text": "好厲害！"
+      }
+    ]
+  },
+  {
+    "Key": "Intro4",
+    "Title": "艾莉坎",
+    "Body": "來，要不要親自試試？這枚[c/FFFFAA:小護符]能把少許[c/AAF0FF:星光]引入你的體內。我再教你用它[c/AADDFF:看見前人留在世上的祕密]。",
+    "Buttons": [
+      {
+        "Key": "Intro5",
+        "Code": "UnlockStarsight",
+        "Text": "收下護符"
+      }
+    ]
+  },
+  {
+    "Key": "Intro5",
+    "Title": "艾莉坎",
+    "Body": "就是這樣！現在，選一樣你想多了解的東西，集中精神，看看會發生什麼……",
+    "Buttons": [
+      {
+        "Key": "End",
+        "Code": "StarsightTutorial",
+        "Text": "……"
+      }
+    ]
+  },
+  {
+    "Key": "AfterTutorial1",
+    "Title": "艾莉坎",
+    "Body": "真行，學得挺快！我會多留幾枚護符在這裡，你有朋友需要就讓他們來拿。我想，你已經能教他們了。",
+    "Buttons": [
+      {
+        "Key": "AfterTutorial2",
+        "Text": "……"
+      }
+    ]
+  },
+  {
+    "Key": "AfterTutorial2",
+    "Title": "艾莉坎",
+    "Body": "若想繼續探尋[c/AAF0FF:星光]的力量，或是幫我研究，就到[c/FFAA77:沙漠]底下去。那裡有個[c/77FFCC:連沙粒都熔成了琉璃的洞窟]，我有位[c/77FFCC:老朋友]住在裡頭，他能幫你一把。路上小心，那裡可不好走。",
+    "Buttons": [
+      {
+        "Key": "End",
+        "Code": "FinishTutorial",
+        "Text": "再見！"
+      }
+    ]
+  },
+  {
+    "Key": "AfterTutorialRepeating",
+    "Title": "艾莉坎",
+    "Body": "需要什麼嗎？",
+    "Buttons": [
+      {
+        "Key": "AfterTutorialRepeatingGuide",
+        "Text": "接下來該去哪裡？"
+      },
+      {
+        "Key": "End",
+        "Text": "沒事了。"
+      }
+    ]
+  },
+  {
+    "Key": "AfterTutorialRepeatingGuide",
+    "Title": "艾莉坎",
+    "Body": "去[c/FFAA77:沙漠]底下，找一座[c/77FFCC:連沙粒都熔成了琉璃的洞窟]。我有位[c/77FFCC:老朋友]住在那裡，他能幫你一把。",
+    "Buttons": [
+      {
+        "Key": "End",
+        "Text": "謝謝！"
+      }
+    ]
+  }
+]

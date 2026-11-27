@@ -1,0 +1,29 @@
+[
+  {
+    "Key": "Start",
+    "Title": "測試對話",
+    "Body": "這是第一段測試文字。",
+    "Buttons": [
+      {
+        "Key": "Second",
+        "Text": "下一頁"
+      },
+      {
+        "Key": "",
+        "Code": "TestFunction",
+        "Text": "測試執行對話指令"
+      }
+    ]
+  },
+  {
+    "Key": "Second",
+    "Title": "測試對話",
+    "Body": "這是第二段測試文字。",
+    "Buttons": [
+      {
+        "Key": "End",
+        "Text": "結束"
+      }
+    ]
+  }
+]

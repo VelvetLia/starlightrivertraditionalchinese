@@ -1,0 +1,36 @@
+[
+  {
+    "Key": "Example",
+    "Title": "教學範例",
+    "Screens": [
+      {
+        "ImagePath": "StarlightRiver/Assets/Tutorials/Example1",
+        "Text": "這是資料驅動教學的範例首頁。你也可以用相同方式編寫教學。"
+      },
+      {
+        "ImagePath": "StarlightRiver/Assets/Tutorials/Example2",
+        "Text": "這是範例教學的第二頁。"
+      }
+    ]
+  },
+  {
+    "Key": "Starsight",
+    "Title": "星靈之視",
+    "Screens": [
+      {
+        "ImagePath": "StarlightRiver/Assets/Tutorials/HintControls",
+        "Text": "將[c/6699FF:游標]移到想觀察的目標上，按下[c/6699FF:Y] 引導星光，讀取與目標有關的[c/AADDFF:遠古知識]。\n\n將[c/6699FF:游標]移到空處再按[c/6699FF:Y]，便能獲得[c/AADDFF:下一步的線索]。"
+      }
+    ]
+  },
+  {
+    "Key": "DashAbility",
+    "Title": "禁忌之風",
+    "Screens": [
+      {
+        "ImagePath": "StarlightRiver/Assets/Tutorials/DashControls",
+        "Text": "按住任意組合的方向鍵（[c/6699FF:W]、[c/6699FF:A]、[c/6699FF:S]、[c/6699FF:D]），再按[c/6699FF:SHIFT]，即可引導星光朝該方向衝刺。\n\n衝刺的力道足以擊碎任何帶有[c/88FFFF:發光藍框]的物體！"
+      }
+    ]
+  }
+]

@@ -1,0 +1,8 @@
+displayName = Starlight River 繁體中文
+author = Velvet & Lia，基礎譯文：Starlight Boat
+version = 0.1.0
+side = Client
+modReferences = StarlightRiver
+sortAfter = StarlightRiver, StarlightRiverZh
+translationMod = true
+buildIgnore = bin/*, obj/*, .git/*, .gitignore, *.md, *.csproj

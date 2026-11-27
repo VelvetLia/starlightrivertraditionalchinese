@@ -1,0 +1,7 @@
+Starlight River Traditional Chinese — 繁體中文翻譯
+本地化基礎譯文源自 Starlight Boat 的《星光之河漢化補丁》，依 GNU GPL v3 授權改作。繁體校訂、補譯與整合：Velvet & Lia。
+Base Chinese translation: Starlight Boat, StarlightRiverZh, commit 49b80a7f149ffe420f334e3ba340470cedf3e2e4, GPL v3.
+https://github.com/lace-wing/StarlightRiverZh
+Original text, characters and artwork: Project Starlight / Starlight River. The mod icon is adapted from the original by adding a translation badge. This package includes translations and localization integration for Starlight River 0.2.9.4.
+https://github.com/ProjectStarlight/StarlightRiver
+See LICENSE.txt for the upstream license.
